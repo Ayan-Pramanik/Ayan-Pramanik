@@ -1,51 +1,73 @@
-# Hi, I'm Ayan 👋
 
-🎓 Master's student in Cybersecurity
-🛡️ Aspiring SOC / Cybersecurity Analyst
-💻 Software Development + Security Automation
+# Hi, I'm Ayan Pramanik
 
-## 🔭 Currently Working On
+Cybersecurity Master's Student | Software Developer
 
-- SOC & Blue Team operations
-- SIEM and detection engineering
-- Windows & Active Directory security
-- Threat hunting
-- Incident response
-- Python security automation
+Based in Sydney, Australia.
 
-## 🛠️ Security Skills
+I am pursuing a Master of Information Technology
+specialising in Cyber Security at Macquarie University
+(WAM: 75), with previous professional software
+development experience.
 
-### Security
-SOC | SIEM | Incident Response | Threat Hunting
-MITRE ATT&CK | Digital Forensics | Network Security
+My interests include security operations, threat
+detection, penetration testing, security automation
+and evidence-based investigations.
 
-### Systems
-Linux | Windows | Active Directory
+## Featured Projects
 
-### Tools
-Wireshark | Nmap | Splunk | Elastic | Sentinel
-Burp Suite | Sysmon | Kali Linux
+### SOC Analyst Portfolio
+Practical Wazuh-based security investigations covering
+alert triage, authentication logs, MITRE ATT&CK mapping,
+incident classification and response recommendations.
 
-### Programming
-Python | JavaScript | TypeScript
+[View investigations](https://github.com/Ayan-Pramanik/soc-portfolio)
 
-## 🚀 Featured Projects
+### Cybersecurity Home SOC
+A home laboratory for developing practical security
+monitoring and detection engineering capabilities.
 
-- Home SOC Lab
-- Threat Hunting Laboratory
-- Incident Response Case Study
-- Network Security Monitoring
-- Digital Forensics Investigation
-- IOC Investigation Toolkit
+[View SOC lab](https://github.com/Ayan-Pramanik/cybersecurity-home-soc)
 
-## 📚 Currently Learning
+### StudySprint
+A study and knowledge management application involving
+document processing, linked notes, flashcards and
+software development.
 
-- Active Directory Security
-- Detection Engineering
-- Azure Security
-- CCNA
-- Security Automation
+[View project](https://github.com/Ayan-Pramanik/StudySprint)
 
-## 📫 Connect
+## Current Projects
 
-[LinkedIn](www.linkedin.com/in/ayan-pramanik386)
+- Offline AI-powered security investigation assistant
+- Linux security monitoring and incident investigations
+- Web application security assessment
+
+## Technical Skills
+
+- Security: Wazuh, SIEM, log analysis, MITRE ATT&CK,
+  OpenCTI, incident investigation
+- Systems: Linux, Windows, networking, SSH
+- Programming: Python, JavaScript, TypeScript, Bash
+- Development: React, Next.js, Node.js, REST APIs, Git
+
+## Currently Learning
+
+- Penetration testing
+- Active Directory security
+- Detection engineering
+- Security auditing and assurance
+
+## Education
+
+Master of Information Technology - Cyber Security
+Macquarie University, Australia | Expected 2027
+
+Bachelor of Technology - Computer Science and Engineering
+2024
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ayan-pramanik386/)
+
+Open to cybersecurity internship opportunities
+in Australia.
